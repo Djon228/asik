@@ -1,0 +1,45 @@
+QORGAUDA AITATYN QYSQA TUSINDIRME
+
+1-TAPSYRMA. Internet duken
+Men shop_db bazasyn quramyn. Ush keste bar: clientter, onimder, tapsyrystar.
+tapsyrystar kestesinde customer_id klientke, product_id onimge bailanady.
+Trigger tapsyrys qosylganda onim sanyn avtomatty turde azaitady.
+JOIN arqyly klienttin tapsyrystaryn, SUM arqyly zhalpy somany, GROUP BY arqyly en kop satylgan onimdi shygardym.
+
+2-TAPSYRMA. Kolledzh zhuyesi
+Men college_system bazasyn quramyn. Studentter, pander, bagalar kesteleri bar.
+Bagalar kestesi student pen pandi foreign key arqyly bailanystyrady.
+INNER JOIN studenttin bagasyn pan atymen shygarady.
+AVG ortasha bagany esepteidi, HAVING ortashasy 80-den zhogary studentterdi shygarady.
+LEFT JOIN bagasy zhoq studentterdi tabu ushin qoldanyldy.
+
+3-TAPSYRMA. Python cikly
+Bagdarlama 10 san engizudi suraidy.
+for cikly 10 ret qaitalanady.
+Ar san qosyndyga qosylady, en ulken san tekseriledi, eger san 0-den kishi bolsa teris_sany artady.
+Sonynda qosyndy, en ulken san, teris sandar sany shygady.
+
+4-TAPSYRMA. Python funkciyalary
+Bul failda sol esep funkciyalar arqyly zhasaldy.
+qosyndy_tabu qosyndyny kaitarady.
+en_ulken_tabu en ulken sandi kaitarady.
+teris_sanau teris sandar sanyn esepteidi.
+Negizgi bolikte 10 san tizimge jinalyp, funkciyalar shakyriladi.
+
+5-TAPSYRMA. HTML + PHP
+Forma POST adisimen aty zhane 3 bagany alady.
+Bos oris bolsa qate habarlamasy shygady.
+Bagalar massivke salynyp, ortasha baga array_sum arqyly, en zhogary baga max arqyly esepteledi.
+
+6-TAPSYRMA. PHP + Array
+Tauarlar massiv ishinde saqtalady.
+foreach arqyly barlyq tauarlar kestege shygady.
+Zhalpy qoima somasy bagasy * sany arqyly esepteledi.
+En qymbat tauar if arqyly anyqtalady.
+Sany 0-den zhogary tauarlar bolek shygarylady.
+
+7-TAPSYRMA. PHP + MySQL CRUD
+employees_db bazasynda employees kestesi bar.
+db.php PDO arqyly baza men PHP-di bailanystyrady.
+add.php qyzmetker qosady, index.php tizimdi shygarady, edit.php ozgertedi, delete.php oshiredi.
+index.php ishinde zhalakysy 300000 tenge den zhogary qyzmetkerler bolek shygady.
